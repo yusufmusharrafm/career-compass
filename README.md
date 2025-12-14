@@ -207,11 +207,6 @@ Future Enhancements
 License
 [Specify your license - MIT, Apache 2.0, etc.]
 
-Author
-Developed by [Your Name] - Final year B.Tech student (AI/DS)
 
-Acknowledgments
-Google Gemini AI for intelligent career guidance
 
-Streamlit for the amazing framework
 
