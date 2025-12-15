@@ -1,307 +1,214 @@
-🚀 Career Compass
-🧭 AI-Powered Career Guidance & Resume Optimization Platform
+# 🚀 Career Compass  
+### 🧭 AI-Powered Career Guidance & Resume Optimization Tool
 
-Career Compass is a professional AI-driven career assistant built using Streamlit and Google Gemini AI.
-It helps job seekers optimize resumes for Applicant Tracking Systems (ATS), identify skill gaps, and receive personalized career advice.
+Career Compass is a professional **AI-powered career guidance platform** built with **Streamlit** and **Google Gemini AI**.  
+It helps job seekers optimize resumes for **Applicant Tracking Systems (ATS)** and receive **personalized career advice**.
 
-✨ Why Career Compass?
+---
 
-🔍 Struggling to pass ATS filters?
-📄 Unsure why your resume gets rejected?
-🎯 Not sure what skills you’re missing for a job?
+## ✨ Overview
 
-👉 Career Compass gives you clarity, scores, and actionable guidance — instantly.
+Career Compass analyzes resumes against job descriptions to:
+- Calculate ATS match scores
+- Identify skill gaps
+- Detect common resume mistakes
+- Provide AI-generated improvement suggestions
 
-🧠 Key Features
-📊 Job Match Analyzer (ATS Optimizer)
+---
 
-✅ ATS Match Score (0–10)
+## 🔑 Features
 
-🔎 Matched & Missing Skills Detection
+### 📊 Job Match Analyzer
+- ATS score calculation (0–10)
+- Matched and missing skills identification
+- Score grading:
+  - 🟢 Excellent (8+)
+  - 🔵 Good (6–8)
+  - 🟡 Fair (4–6)
+  - 🔴 Needs Work (<4)
+- Color-coded visual feedback
+- AI-generated actionable tips
 
-🏷️ Score Grading
+---
 
-🟢 Excellent (8+)
+### 📝 Resume Quality Checker
+- Grammar and spelling checks
+- ATS optimization analysis
+- Detection of:
+  - Personal pronouns
+  - Weak language
+  - Missing metrics and numbers
+- Action verb and content quality analysis
+- Resume length validation (ideal: 200–800 words)
 
-🔵 Good (6–8)
+---
 
-🟡 Fair (4–6)
+### 🤖 Career Mentor AI
+- AI-powered career Q&A using Google Gemini
+- Suggested career questions
+- Context-aware, personalized guidance
 
-🔴 Needs Work (<4)
+---
 
-🎨 Color-coded visual feedback
+### 📄 PDF Resume Upload
+- Upload PDF resumes
+- Automatic text extraction
+- Instant analysis
 
-💡 AI-generated improvement tips
+---
 
-📝 Resume Quality Checker
+### 🎨 UI & Theme
+- Light and Dark mode
+- Modern glassmorphism design
+- Smooth animations
+- Professional typography
 
-✍️ Grammar & spelling issue detection
+---
 
-🤖 ATS optimization checks:
+## 🔄 Application Flow
 
-Personal pronouns
+```mermaid
+flowchart TD
+    A[Upload / Paste Resume] --> B[Paste Job Description]
+    B --> C[Resume Text Parsing]
+    C --> D[Skill Matching Engine]
+    D --> E[ATS Score Calculation]
+    E --> F[Gemini AI Analysis]
+    F --> G[Visual Results & Suggestions]
+```
 
-Weak/soft language
+---
 
-Missing metrics & numbers
+## 🧰 Tech Stack
 
-📈 Action verb & achievement analysis
+### Frontend
+- **Streamlit** – Interactive web UI
 
-📏 Resume length validation (Ideal: 200–800 words)
+### AI Engine
+- **Google Generative AI (Gemini 1.5 Flash / Gemini Pro)**
 
-🤝 Career Mentor AI
+### PDF Processing
+- **PyPDF** – Resume text extraction
 
-💬 AI-powered career Q&A using Google Gemini
+### Environment Management
+- **python-dotenv** – Secure API key handling
 
-📌 Suggested questions for quick guidance
+### Language
+- **Python 3.8+**
 
-🎯 Context-aware, personalized responses
+---
 
-📂 PDF Resume Upload
+## ⚙️ Installation
 
-📄 Upload PDF resumes directly
-
-🔍 Automatic text extraction using PyPDF
-
-⚡ Instant analysis
-
-🎨 UI & Theme Customization
-
-🌗 Light / Dark mode toggle
-
-💎 Modern glassmorphism UI
-
-🌈 Gradient backgrounds & smooth animations
-
-🖋️ Professional typography
-
-🔄 Application Flow (How It Works)
-┌──────────────┐
-│  User Input  │
-│ (Resume + JD)│
-└──────┬───────┘
-       │
-       ▼
-┌────────────────────┐
-│ Resume Text Parser │
-│   (PDF / Text)     │
-└──────┬─────────────┘
-       │
-       ▼
-┌────────────────────┐
-│ Skill Matching     │
-│ ATS Score Engine   │
-└──────┬─────────────┘
-       │
-       ▼
-┌────────────────────┐
-│ Gemini AI Analysis │
-│ Suggestions & Tips │
-└──────┬─────────────┘
-       │
-       ▼
-┌────────────────────┐
-│ Visual Dashboard   │
-│ Scores & Feedback  │
-└────────────────────┘
-
-🧰 Tech Stack Explained
-🖥️ Frontend
-
-Streamlit
-
-Rapid UI development
-
-Interactive dashboards
-
-Lightweight & Python-friendly
-
-🧠 AI Engine
-
-Google Generative AI (Gemini)
-
-Resume improvement suggestions
-
-Career Q&A & mentoring
-
-Context-aware responses
-
-Models Used
-
-gemini-1.5-flash
-
-gemini-pro
-
-📄 PDF Processing
-
-PyPDF
-
-Extracts text from uploaded resumes
-
-Enables instant resume parsing
-
-🔐 Environment Management
-
-python-dotenv
-
-Secure API key handling
-
-Cleaner configuration management
-
-🐍 Language
-
-Python 3.8+
-
-Core logic
-
-AI integration
-
-Text analysis
-
-⚙️ Installation & Setup
-✅ Prerequisites
+### Prerequisites
+```bash
 python --version
-# Python 3.8 or higher
+```
+(Python 3.8 or higher)
 
-📥 Setup Steps
-1️⃣ Clone the repository
-git clone https://github.com/yusufmusharrafm/career-compass-streamlit.git
+---
+
+### Setup Steps
+
+Clone the project:
+```bash
+git clone https://github.com/your-username/career-compass-streamlit.git
 cd career-compass-streamlit
+```
 
-2️⃣ Create virtual environment (recommended)
+Create virtual environment (recommended):
+```bash
 python -m venv venv
+```
 
+Activate environment:
 
-Activate
-
-Windows:
-
+**Windows**
+```bash
 venv\Scripts\activate
+```
 
-
-Linux / Mac:
-
+**Linux / Mac**
+```bash
 source venv/bin/activate
+```
 
-3️⃣ Install dependencies
+Install dependencies:
+```bash
 pip install -r requirements.txt
+```
 
+---
 
-or
+## 🔑 Configure Gemini API Key
 
-pip install streamlit pypdf python-dotenv google-generativeai
-
-🔑 Configure Gemini API Key
-
-Create a .env file:
-
+Create a `.env` file in the project root:
+```bash
 GEMINI_API_KEY=your_api_key_here
+```
 
+Get your API key from:  
+https://aistudio.google.com/app/apikey
 
-🔗 Get API Key:
-👉 https://aistudio.google.com/app/apikey
+---
 
-▶️ Run the Application
+## ▶️ Run the Application
+
+```bash
 streamlit run app.py
+```
 
-
-📍 Open in browser:
+Open in browser:  
 http://localhost:8501
 
-📁 Project Structure
+---
+
+## 📁 Project Structure
+
+```text
 career-compass-streamlit/
-│
-├── app.py              # Main Streamlit application
-├── requirements.txt    # Dependencies
-├── .env                # API keys
-├── README.md           # Documentation
-└── venv/               # Virtual environment (optional)
+├── app.py
+├── requirements.txt
+├── .env
+├── README.md
+└── venv/
+```
 
-🧪 Usage Guide
-🔍 Analyze Resume Match
+---
 
-Open Job Match Analyzer
+## ⚙️ Customization
 
-Upload or paste resume
+### Add More Skills
+```python
+SKILL_LIST = ["python", "java", "react", "docker", "aws"]
+```
 
-Paste job description
-
-Click Analyze Match
-
-Review:
-
-ATS score
-
-Skill gaps
-
-AI suggestions
-
-📝 Check Resume Quality
-
-Go to Resume Quality Checker
-
-Upload or paste resume
-
-Click Check Resume
-
-Review grammar, ATS, and content insights
-
-💬 Get Career Advice
-
-Open Career Mentor
-
-Ask a question or select suggestions
-
-Click Get Advice
-
-Receive AI-generated guidance
-
-⚙️ Customization
-🛠️ Add More Skills
-SKILL_LIST = [
-  "python", "java", "react", "docker", "aws"
-]
-
-📊 Adjust Scoring Thresholds
-if score >= 8:
-    label = "Excellent Match"
-elif score >= 6:
-    label = "Good Match"
-
-🤖 Change AI Model
+### Change Gemini Model
+```python
 model = genai.GenerativeModel("gemini-1.5-flash")
-# or "gemini-pro"
+```
 
-🧯 Troubleshooting
-❌ API Key Issues
+---
 
-Ensure .env is in project root
+## 🧯 Troubleshooting
 
-No quotes or spaces in key
+- Ensure `.env` file is in root directory  
+- No quotes or spaces in API key  
+- Some scanned PDFs may not parse correctly  
 
-Use:
+---
 
-load_dotenv(override=True)
+## 🚀 Future Enhancements
 
-❌ Model Not Found
-python -c "import google.generativeai as genai; print(genai.list_models())"
+- Resume templates
+- Industry-specific skill suggestions
+- Cover letter generator
+- LinkedIn profile optimizer
+- Interview preparation module
+- Job application tracker
 
-❌ PDF Parsing Issues
+---
 
-Some scanned PDFs may fail
+## 📜 License
 
-Try copy-paste as fallback
-
-🔮 Future Enhancements
-
-📄 Resume templates
-
-🏭 Industry-specific skill suggestions
-
-✉️ Cover letter generator
-
-🔗 LinkedIn profile optimizer
-
-🎤 Interview preparation
-
-📌 Job application tracker
+MIT License
